@@ -2,7 +2,7 @@
 
 [![WordPress Version](https://img.shields.io/badge/WordPress-Requires_5.0%2B-blue.svg)](https://wordpress.org/)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Version](https://img.shields.io/badge/Version-1.5-brightgreen.svg)]()
+[![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen.svg)]()
 [![Translation](https://img.shields.io/badge/Translation-Arabic%20(ar)-success.svg)]()
 
 A lightweight, developer-friendly WordPress plugin designed to instantly populate your local or staging environments with meaningful Arabic dummy data, including posts, featured images, and user comments.
@@ -19,7 +19,7 @@ Testing Arabic interfaces with "Lorem Ipsum" or broken character sets is frustra
 
 **The Goal:** I built *WP Dummy Arabic Data* to solve my own headache. It is designed to be the ultimate companion tool for Arab developers and RTL designers, allowing you to instantly inject authentic-looking Arabic posts and active comment sections into your test sites with a single click.
 
-## ✨ Current Features (v1.5)
+## ✨ Current Features (v1.0.0)
 
 *   **Arabic Post Generation:** Paste your desired titles and automatically generate posts with Arabic demo content.
 *   **Automatic Featured Images:** Automatically fetches and assigns high-quality random placeholder images via Picsum.
