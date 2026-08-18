@@ -1,0 +1,88 @@
+# Copyright (C) 2026 iBazzo
+# This file is distributed under the same license as the Dummy Arabic Data plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dummy Arabic Data 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dummy-arabic-data\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-18T15:04:55+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dummy-arabic-data\n"
+
+#. Plugin Name of the plugin
+#: dummy-arabic-data.php
+#: dummy-arabic-data.php:19
+#: dummy-arabic-data.php:20
+msgid "Dummy Arabic Data"
+msgstr "بيانات عربية تجريبية"
+
+#. Description of the plugin
+#: dummy-arabic-data.php
+msgid "A simple plugin to insert Arabic dummy data (comments & posts) supporting featured images and custom demo content."
+msgstr "إضافة بسيطة لإدراج بيانات عربية تجريبية (تعليقات ومقالات) تدعم الصور البارزة والمحتوى التجريبي المخصص."
+
+#. Author of the plugin
+#: dummy-arabic-data.php
+msgid "iBazzo"
+msgstr "iBazzo"
+
+#: dummy-arabic-data.php:31
+msgid "Insert Dummy Arabic Data"
+msgstr "إدراج بيانات عربية تجريبية"
+
+#: dummy-arabic-data.php:36
+msgid "1. Insert Dummy Posts"
+msgstr "1. إدراج مقالات تجريبية"
+
+#: dummy-arabic-data.php:41
+msgid "Post Titles (each title in a new line):"
+msgstr "عناوين المقالات (كل عنوان في سطر جديد):"
+
+#: dummy-arabic-data.php:45
+msgid "Note:"
+msgstr "ملاحظة:"
+
+#: dummy-arabic-data.php:45
+msgid "To prevent server timeouts from fetching images, try inserting no more than 5-10 posts at a time."
+msgstr "لتجنب توقف الخادم أثناء جلب الصور، حاول ألا تدرج أكثر من 5 إلى 10 مقالات في المرة الواحدة."
+
+#: dummy-arabic-data.php:49
+msgid "Select Category:"
+msgstr "اختر التصنيف:"
+
+#: dummy-arabic-data.php:52
+msgid "— Select —"
+msgstr "— اختر —"
+
+#: dummy-arabic-data.php:61
+msgid "Insert Posts"
+msgstr "إدراج المقالات"
+
+#: dummy-arabic-data.php:67
+msgid "2. Insert Dummy Comments"
+msgstr "2. إدراج تعليقات تجريبية"
+
+#: dummy-arabic-data.php:70
+msgid "This will add a random Arabic comment to all published posts that do not already have one. It is safe to run multiple times."
+msgstr "سيقوم هذا الإجراء بإضافة تعليق عربي عشوائي إلى جميع المقالات المنشورة التي لا تحتوي على تعليقات بالفعل. من الآمن تشغيله عدة مرات."
+
+#: dummy-arabic-data.php:71
+msgid "Insert Comments"
+msgstr "إدراج التعليقات"
+
+#. translators: %d: Number of dummy posts inserted
+#: dummy-arabic-data.php:133
+#, php-format
+msgid "%d dummy posts inserted successfully!"
+msgstr "تم إدراج %d مقال تجريبي بنجاح!"
+
+#. translators: %d: Number of dummy comments inserted
+#: dummy-arabic-data.php:187
+#, php-format
+msgid "%d dummy comments inserted successfully!"
+msgstr "تم إدراج %d تعليق تجريبي بنجاح!"
